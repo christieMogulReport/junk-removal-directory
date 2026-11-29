@@ -81,7 +81,7 @@ Angi's 2026 data puts the national average rental at about **$386**, with most h
 
 Common add-ons to look for in the quote:
 
-- **Permit** to place the dumpster on a street or sidewalk: roughly $10 to $100, depending on the city ([Angi](https://www.angi.com/articles/cost-dumpster-rental.htm)). Driveway placement often needs none, but check.
+- **Permit** to place the dumpster on a street or sidewalk: roughly $10 to $100, depending on the city ([Angi](https://www.angi.com/articles/cost-dumpster-rental.htm)). Driveway placement often needs none, but check. See [Dumpster permits: when you need one and who pulls it](/roll-off-dumpster-permit-rules/).
 - **Extra days:** most rentals include about 7 days. Published examples run from $10 a day (Lake Area Disposal) to $15 (Eko) to $20 (Dumpee).
 - **Per-item fees** for mattresses, tires, and appliances with refrigerant. Examples: mattress $25 to $30, tire $15 to $20, refrigerant appliance $40 to $65 ([Dumpee](https://dumpeedumpsters.com/company-policies/), [Chuck-It Haulers](https://www.chuckithaulers.com/roll-offs)).
 - **Contamination, wasted-trip, and relocation fees:** Dumpee lists $150 to $350 for contamination, $125 for a failed pickup, and $75 to $150 to relocate. Roll-Off Dumpster Direct says a wasted-trip fee of up to $500 is typical if you are not ready when the driver arrives.
