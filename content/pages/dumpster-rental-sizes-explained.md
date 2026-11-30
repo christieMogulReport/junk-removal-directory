@@ -73,7 +73,7 @@ Volume tells you what fits. Weight tells you what you will pay. Heavy debris hit
 
 **What to do about it:** Tell the hauler exactly what you are throwing away. For concrete, brick, dirt, or roofing, ask for a "heavy material" or "clean load" dumpster. Haulers commonly sell small boxes, often 10 yard or smaller, for this, and may require the material to be kept separate from other trash. Do not mix it into a general debris box.
 
-Extra weight is billed per ton or per pound. Angi puts typical overweight charges at **$40 to $200 per extra ton** ([Angi](https://www.angi.com/articles/cost-dumpster-rental.htm)). Published examples include $65 per ton (Dumpee Dumpsters), $75 per ton (Lake Area Disposal), and $0.03 per pound, which is about $60 per ton (Eko Services).
+Extra weight is billed per ton or per pound. Angi puts typical overweight charges at **$40 to $200 per extra ton** ([Angi](https://www.angi.com/articles/cost-dumpster-rental.htm)). Published examples include $65 per ton (Dumpee Dumpsters), $75 per ton (Lake Area Disposal), and $0.03 per pound, which is about $60 per ton (Eko Services). For a deeper look at tons included by size, overage rates, the landfill scale ticket, and how to estimate your load, see [Dumpster weight limits and overage fees explained](/dumpster-weight-limits-and-overage-fees-explained/).
 
 ## How much does a dumpster rental cost?
 
