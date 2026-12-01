@@ -14,7 +14,7 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 9. [DONE 2026-11-27] estate-cleanout-checklist: sort, sell, donate, haul, hire; timeline
 10. [DONE 2026-11-28] roll-off-dumpster-permit-rules: when you need a street permit, who to call, typical cost, HOA rules
 11. [DONE 2026-11-29] dumpster-weight-limits-and-overage-fees-explained: tons, overage per ton, heavy-material boxes
-12. heavy-debris-dumpsters-concrete-dirt-brick-roofing: clean-load rules and weights (EPA table)
+12. [DONE 2026-11-30] heavy-debris-dumpsters-concrete-dirt-brick-roofing: clean-load rules and weights (EPA table)
 13. how-to-load-a-dumpster-without-overfilling: loading order, fill line, evenly distributed
 14. what-can-and-cant-go-in-a-dumpster: master list with sources
 15. questions-to-ask-before-hiring-a-junk-removal-company: licensing, insurance, pricing, donation/recycling
