@@ -137,7 +137,7 @@ Items commonly banned from roll-offs include batteries, paint and other liquids,
 
 **Can I put a hot tub, sofa, or mattress in a dumpster?** Furniture usually yes. Mattresses often carry a per-item fee, and a few places ban them. Hot tubs are bulky and heavy, so ask first. For mattresses, see our [mattress disposal guide](/mattress-disposal-how-to-get-rid-of-a-mattress/).
 
-**Can I overfill or load heavy stuff on one side?** No. Load evenly, keep debris below the top edge, and put the heaviest items on the bottom and spread out.
+**Can I overfill or load heavy stuff on one side?** No. Load evenly, keep debris below the top edge, and put the heaviest items on the bottom and spread out. Step-by-step loading order and what overfilling costs: [How to load a dumpster without overfilling](/how-to-load-a-dumpster-without-overfilling/).
 
 **How long can I keep it?** Rentals typically include about 7 days, and extra days are billed. Some haulers rent for a day or two for less, per Angi.
 
