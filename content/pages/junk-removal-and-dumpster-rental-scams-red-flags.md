@@ -89,6 +89,8 @@ A related complaint from the BBB Scam Tracker: someone booked a dumpster online 
 6. **For a junk hauler, get the price before loading** and ask where the junk is going ([1-800-GOT-JUNK](https://www.1800gotjunk.com/us_en/pricing), [Ector County, TX](https://www.ectorcountytx.gov/273/Environmental-Enforcement)).
 7. **Slow down.** A real company can wait while you check ([Washington L&I](https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/hire-smart-step-by-step)).
 
+For a fuller list of questions to ask any hauler (licensing, insurance, pricing, donation receipts, damage, and payment), see [Questions to ask before hiring a junk removal company](/questions-to-ask-before-hiring-a-junk-removal-company/).
+
 ## If it already happened
 
 - **A dumpster is already in your driveway and you paid someone in a chat.** Call the company whose name is on the dumpster, using the number on its own website or business listing, not the number in the ad or a text. Tell them you paid a third party ([Coastline Disposal](https://www.coastlinedisposal.com/blog/dumpster-rental-scam-how-to-protect-yourself)). Don't dump the load in the street. Stop sending money to the seller.

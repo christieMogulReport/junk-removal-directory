@@ -151,7 +151,8 @@ Some items are refused outright. See [What junk removal companies won't take](/w
 3. **Mention stairs, long carries, heavy items, and anything on the surcharge list up front.** These are the usual reasons a quote changes.
 4. **Ask what's included.** HomeGuide suggests confirming the quote covers pickup, loading, taxes, dump fees, and mileage, and asking about hazardous waste and e-waste surcharges ([HomeGuide](https://homeguide.com/costs/junk-removal-prices)).
 5. **Get the final price before work starts.** Reputable companies confirm the price before loading. Be wary of a crew that won't put a number on it, raises the price after the truck is full, or wants cash only. See [Junk removal and dumpster rental scams: red flags](/junk-removal-and-dumpster-rental-scams-red-flags/).
-6. **Compare at least three quotes.** Angi recommends talking with at least three local companies ([Angi](https://www.angi.com/articles/how-much-does-junk-removal-cost.htm)). Junk King advertises that it will beat any written estimate ([Junk King](https://www.junk-king.com/pricing)), so a written quote from a competitor can be worth having.
+6. **Ask the right questions.** Licensing, insurance, minimums, surcharges, and where your junk goes: see [Questions to ask before hiring a junk removal company](/questions-to-ask-before-hiring-a-junk-removal-company/).
+7. **Compare at least three quotes.** Angi recommends talking with at least three local companies ([Angi](https://www.angi.com/articles/how-much-does-junk-removal-cost.htm)). Junk King advertises that it will beat any written estimate ([Junk King](https://www.junk-king.com/pricing)), so a written quote from a competitor can be worth having.
 
 ## Ways to save
 

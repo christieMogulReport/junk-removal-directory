@@ -233,6 +233,7 @@ If the house has to be emptied by a closing date or a lease end, tell the estate
 - [Appliance haul-away: refrigerators, washers, and dryers](/appliance-haul-away-refrigerators-washers-dryers/)
 - [Hot tub removal: costs and options](/hot-tub-removal-cost-and-options/)
 - [Junk removal and dumpster rental scams: red flags](/junk-removal-and-dumpster-rental-scams-red-flags/)
+- [Questions to ask before hiring a junk removal company](/questions-to-ask-before-hiring-a-junk-removal-company/)
 
 ## Sources
 

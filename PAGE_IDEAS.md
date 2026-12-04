@@ -17,7 +17,7 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 12. [DONE 2026-11-30] heavy-debris-dumpsters-concrete-dirt-brick-roofing: clean-load rules and weights (EPA table)
 13. [DONE 2026-12-02] how-to-load-a-dumpster-without-overfilling: loading order, fill line, evenly distributed
 14. what-can-and-cant-go-in-a-dumpster: master list with sources
-15. questions-to-ask-before-hiring-a-junk-removal-company: licensing, insurance, pricing, donation/recycling
+15. [DONE 2026-12-03] questions-to-ask-before-hiring-a-junk-removal-company: licensing, insurance, pricing, donation/recycling
 16. [DONE 2026-11-20] junk-removal-scams-and-red-flags: shipped as junk-removal-and-dumpster-rental-scams-red-flags (fake dumpster ads, cash-only dumpers, bait-and-switch fees)
 
 ## Project-based guides
