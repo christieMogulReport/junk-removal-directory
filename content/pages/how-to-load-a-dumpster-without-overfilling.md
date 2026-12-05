@@ -119,7 +119,7 @@ The trip fee isn't the whole bill. You also lose time, may need a second dumpste
 
 ## Prohibited items: a quick reminder
 
-Loading well doesn't help if the wrong thing is in the box. A prohibited item can mean a per-item fee or a box the driver won't take.
+Loading well doesn't help if the wrong thing is in the box. A prohibited item can mean a per-item fee or a box the driver won't take. For the full item-by-item list (allowed, restricted, surcharge, and prohibited), see [What can and can't go in a dumpster](/what-can-and-cant-go-in-a-dumpster/).
 
 - **Budget Dumpster** never accepts hazardous waste (flammable, corrosive, reactive, or toxic), refrigerators, hot water tanks, or tires, and charges a disposal fee for prohibited items. Per-item disposal fees run **$25 to $200** ([Budget Dumpster rental tips](https://www.budgetdumpster.com/resources/rental-period-tips.php), [Budget Dumpster fees](https://www.budgetdumpster.com/resources/dumpster-fees.php)).
 - **Dumpsters.com** says a prohibited item can mean a trip fee because the driver can't take the box to the landfill, plus $25 to $200 per item for restricted items ([Dumpsters.com loading guide](https://www.dumpsters.com/resources/how-to-load-a-dumpster)).
