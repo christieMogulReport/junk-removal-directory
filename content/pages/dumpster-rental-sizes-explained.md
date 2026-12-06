@@ -45,6 +45,8 @@ These matches come from the "ideal for" lists that large haulers publish. Use th
 
 A 20 yard dumpster is described by Angi as fitting in most residential driveways, which can help you avoid a street permit ([Angi](https://www.angi.com/articles/cost-dumpster-rental.htm)). Measure your driveway anyway: a typical 20 to 40 yard roll-off is about 22 feet long.
 
+Cleaning out a garage? The [garage cleanout checklist](/garage-cleanout-checklist-and-what-size-dumpster/) matches sizes to one-, two-, and three-car garages and lists the paint, oil, and propane that can't go in.
+
 ## The weight trap: why a half-full dumpster can be "full"
 
 Volume tells you what fits. Weight tells you what you will pay. Heavy debris hits the weight limit long before the box looks full. Here are weights from the U.S. EPA's volume-to-weight conversion table, so you can see the difference:

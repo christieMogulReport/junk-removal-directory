@@ -56,7 +56,7 @@ Renting a whole dumpster for one couch rarely makes sense. Angi puts the minimum
 
 ### Garage and basement cleanouts
 
-This is where the two options are closest. If your pile fits in about **a quarter to half a truck**, Angi's $125–$400 range for junk removal overlaps the low end of a 10 yard dumpster ($225–$575), and the crew does the lifting. Once you are past half a truck, or you want to sort over a few weekends, a dumpster usually wins. Angi's junk removal article itself says renting a dumpster often costs less because you do the loading ([Angi](https://www.angi.com/articles/how-much-does-junk-removal-cost.htm)). Basements add stairs, which Angi says push junk removal labor toward the high end ([Angi](https://www.angi.com/articles/how-much-does-junk-removal-cost.htm)).
+This is where the two options are closest. If your pile fits in about **a quarter to half a truck**, Angi's $125–$400 range for junk removal overlaps the low end of a 10 yard dumpster ($225–$575), and the crew does the lifting. Once you are past half a truck, or you want to sort over a few weekends, a dumpster usually wins. Angi's junk removal article itself says renting a dumpster often costs less because you do the loading ([Angi](https://www.angi.com/articles/how-much-does-junk-removal-cost.htm)). Basements add stairs, which Angi says push junk removal labor toward the high end ([Angi](https://www.angi.com/articles/how-much-does-junk-removal-cost.htm)). For a step-by-step garage plan, including the hazmat items to pull first and which size fits a one-, two-, or three-car garage, see the [garage cleanout checklist](/garage-cleanout-checklist-and-what-size-dumpster/).
 
 ### Estate cleanouts
 

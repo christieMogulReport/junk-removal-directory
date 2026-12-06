@@ -21,7 +21,7 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 16. [DONE 2026-11-20] junk-removal-scams-and-red-flags: shipped as junk-removal-and-dumpster-rental-scams-red-flags (fake dumpster ads, cash-only dumpers, bait-and-switch fees)
 
 ## Project-based guides
-17. garage-cleanout-checklist-and-what-size-dumpster
+17. [DONE 2026-12-05] garage-cleanout-checklist-and-what-size-dumpster
 18. basement-cleanout-guide-water-damage-and-hazmat-notes
 19. moving-out-cleanout-guide-for-landlords-and-tenants (eviction/leftover belongings: say check local law)
 20. renovation-debris-guide-kitchen-bathroom-remodel-dumpster-size
