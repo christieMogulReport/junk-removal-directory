@@ -9,7 +9,7 @@ The garage is where everything goes when nobody has decided what to do with it y
 
 > **Quick answer.** **Start with a hazmat box.** Paint, thinners, motor oil, other automotive fluids, pesticides, propane tanks, car batteries, and lithium-ion tool batteries can't go in a rental dumpster ([Budget Dumpster](https://www.budgetdumpster.com/resources/what-can-you-throw-dumpster.php)). Then sort into keep, sell or donate, and haul. For size: a **lightly full one-car garage** usually fits a **10 yard**, Budget Dumpster pitches its **12 yard** for garage cleanouts, a **packed two-car garage** usually needs a **15 or 20 yard**, and a **three-car garage or workshop** usually justifies a **20 yard** ([Dumpsters.com](https://www.dumpsters.com/pricing/roll-off-dumpster-prices), [Budget Dumpster](https://www.budgetdumpster.com/budget-dumpster-sizes/twelve-yard-dumpster.php), [T&T Dumpsters, Utah](https://tntdump.com/blog/garage-cleanout-dumpster-guide)). Dumpsters.com's sample garage cleanout (10 or 15 yard) averages **$307 to $729**. A junk removal crew averages **$200 to $700**, with a **$450** national average, in Angi's 2026 data ([Dumpsters.com](https://www.dumpsters.com/pricing/roll-off-dumpster-prices), [Angi](https://www.angi.com/articles/garage-clean-out-cost.htm)). Those are published ranges, not quotes. Confirm sizes, prices, and accepted items with your hauler and your city.
 
-This page is the garage-specific plan. For the general size chart, see [Dumpster rental sizes explained](/dumpster-rental-sizes-explained/). For a full price breakdown, see [How much does a dumpster rental cost?](/how-much-does-a-dumpster-rental-cost/) and [How much does junk removal cost?](/how-much-does-junk-removal-cost/). Clearing a garage as part of a loved one's estate? Start with the [estate cleanout checklist](/estate-cleanout-checklist/).
+This page is the garage-specific plan. For the general size chart, see [Dumpster rental sizes explained](/dumpster-rental-sizes-explained/). For a full price breakdown, see [How much does a dumpster rental cost?](/how-much-does-a-dumpster-rental-cost/) and [How much does junk removal cost?](/how-much-does-junk-removal-cost/). Clearing a garage as part of a loved one's estate? Start with the [estate cleanout checklist](/estate-cleanout-checklist/). Doing the basement too, or dealing with water damage? See the [basement cleanout guide](/basement-cleanout-guide-water-damage-and-hazmat-notes/).
 
 ## Why garage cleanouts go sideways
 
@@ -183,6 +183,7 @@ For a longer list, see [Questions to ask before hiring a junk removal company](/
 - [Questions to ask before hiring a junk removal company](/questions-to-ask-before-hiring-a-junk-removal-company/)
 - [Junk removal and dumpster rental scams: red flags](/junk-removal-and-dumpster-rental-scams-red-flags/)
 - [Estate cleanout checklist](/estate-cleanout-checklist/)
+- [Basement cleanout guide: water damage, flood debris, and hazmat notes](/basement-cleanout-guide-water-damage-and-hazmat-notes/)
 
 ## Sources
 
