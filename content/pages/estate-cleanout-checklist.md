@@ -171,6 +171,7 @@ Once family, buyers, and charities have taken what they will, what's left goes t
 - **Declutter first, then clean.** Angi lists house cleaning at **$25 to $200 per hour**, and a deep clean as an add-on of about **$70 to $370** ([Angi](https://www.angi.com/articles/estate-cleanout-services-cost.htm)).
 - **Forward the mail** to the executor, and shut off utilities once cleaning and repairs are done ([1-800-GOT-JUNK](https://www.1800gotjunk.com/us_en/blog/decluttering/estate-probate-cleanout)).
 - **Do a final sweep** of every closet, attic, crawl space, and the garage before you hand over keys.
+- **If your loved one rented,** the landlord's rules for a deceased tenant's belongings and deposit may apply, and they vary by state (Texas, for example, has Property Code § 92.014) ([Tex. Prop. Code ch. 92](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm)). See our [move-out cleanout guide for landlords and tenants](/moving-out-cleanout-guide-for-landlords-and-tenants/) for how left-behind property and deposits work.
 
 ## A realistic timeline
 
@@ -234,6 +235,7 @@ If the house has to be emptied by a closing date or a lease end, tell the estate
 - [Hot tub removal: costs and options](/hot-tub-removal-cost-and-options/)
 - [Junk removal and dumpster rental scams: red flags](/junk-removal-and-dumpster-rental-scams-red-flags/)
 - [Questions to ask before hiring a junk removal company](/questions-to-ask-before-hiring-a-junk-removal-company/)
+- [Move-out cleanout guide for landlords and tenants](/moving-out-cleanout-guide-for-landlords-and-tenants/)
 
 ## Sources
 

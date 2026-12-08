@@ -23,7 +23,7 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 ## Project-based guides
 17. [DONE 2026-12-05] garage-cleanout-checklist-and-what-size-dumpster
 18. [DONE 2026-12-06] basement-cleanout-guide-water-damage-and-hazmat-notes
-19. moving-out-cleanout-guide-for-landlords-and-tenants (eviction/leftover belongings: say check local law)
+19. [DONE 2026-12-07] moving-out-cleanout-guide-for-landlords-and-tenants
 20. renovation-debris-guide-kitchen-bathroom-remodel-dumpster-size
 21. roof-replacement-dumpster-size-shingle-weight
 22. yard-waste-and-tree-debris-removal-options (city pickup vs haulers vs dumpster)
