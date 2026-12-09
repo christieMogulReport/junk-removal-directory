@@ -47,6 +47,8 @@ A 20 yard dumpster is described by Angi as fitting in most residential driveways
 
 Cleaning out a garage? The [garage cleanout checklist](/garage-cleanout-checklist-and-what-size-dumpster/) matches sizes to one-, two-, and three-car garages and lists the paint, oil, and propane that can't go in.
 
+Remodeling a kitchen or bathroom? The [renovation debris guide](/renovation-debris-guide-kitchen-bathroom-remodel-dumpster-size/) splits cosmetic updates from full guts, and covers why tile and a cast iron tub can hit the weight limit first.
+
 ## The weight trap: why a half-full dumpster can be "full"
 
 Volume tells you what fits. Weight tells you what you will pay. Heavy debris hits the weight limit long before the box looks full. Here are weights from the U.S. EPA's volume-to-weight conversion table, so you can see the difference:
