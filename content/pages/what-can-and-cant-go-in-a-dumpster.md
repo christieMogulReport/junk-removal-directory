@@ -174,7 +174,7 @@ A neighbor tossing a few tires or a paint can into your open box is still your p
 | Home or garage cleanout | Household junk, wooden furniture, boxes, clothing, toys | Mattresses, couches, TVs, old fridges, paint cans, propane tanks, chemicals, batteries |
 | Estate cleanout | Furniture, household goods | Same as above, plus medications, sharps, and old electronics. See the [estate cleanout checklist](/estate-cleanout-checklist/) |
 | Kitchen or bath remodel | Drywall, cabinets, countertops, tile, toilets, flooring | Water heater, appliances, adhesives, wet paint, heavy tile weight. See the [renovation debris guide](/renovation-debris-guide-kitchen-bathroom-remodel-dumpster-size/) |
-| Roofing | Shingles, underlayment, plywood | Weight. Some haulers want a dedicated shingle load. See [heavy debris](/heavy-debris-dumpsters-concrete-dirt-brick-roofing/) |
+| Roofing | Shingles, underlayment, plywood | Weight. Some haulers want a dedicated shingle load. See [heavy debris](/heavy-debris-dumpsters-concrete-dirt-brick-roofing/) and the [roof replacement dumpster guide](/roof-replacement-dumpster-size-shingle-weight/) |
 | Yard or landscaping | Branches, shrubs, grass (where allowed) | Stumps (fee or size limit), dirt (heavy box), yard waste bans by area |
 | Concrete, patio, or driveway removal | Concrete, brick, asphalt in a heavy-debris box | Mixing with trash, which can turn a clean load into a mixed load. See [heavy debris](/heavy-debris-dumpsters-concrete-dirt-brick-roofing/) |
 | Hot tub removal | Wood, panels, shell pieces | Electrical parts and pumps. See [hot tub removal](/hot-tub-removal-cost-and-options/) |

@@ -49,6 +49,8 @@ Cleaning out a garage? The [garage cleanout checklist](/garage-cleanout-checklis
 
 Remodeling a kitchen or bathroom? The [renovation debris guide](/renovation-debris-guide-kitchen-bathroom-remodel-dumpster-size/) splits cosmetic updates from full guts, and covers why tile and a cast iron tub can hit the weight limit first.
 
+Replacing a roof? The [roof replacement dumpster guide](/roof-replacement-dumpster-size-shingle-weight/) sizes the box by squares and layers, and notes that IKO says 30 and 40 yard boxes are not meant for asphalt shingles.
+
 ## The weight trap: why a half-full dumpster can be "full"
 
 Volume tells you what fits. Weight tells you what you will pay. Heavy debris hits the weight limit long before the box looks full. Here are weights from the U.S. EPA's volume-to-weight conversion table, so you can see the difference:
