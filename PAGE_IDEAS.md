@@ -26,7 +26,7 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 19. [DONE 2026-12-07] moving-out-cleanout-guide-for-landlords-and-tenants
 20. [DONE 2026-12-08] renovation-debris-guide-kitchen-bathroom-remodel-dumpster-size
 21. [DONE 2026-12-09] roof-replacement-dumpster-size-shingle-weight
-22. yard-waste-and-tree-debris-removal-options (city pickup vs haulers vs dumpster)
+22. [DONE 2026-12-10] yard-waste-and-tree-debris-removal-options (city pickup vs haulers vs dumpster)
 23. hoarding-cleanout-guide-for-families (compassion, safety, professional cleanouts, mental health resources)
 24. downsizing-and-decluttering-before-a-move-sell-donate-haul
 25. construction-debris-disposal-for-homeowners-diy-demolition

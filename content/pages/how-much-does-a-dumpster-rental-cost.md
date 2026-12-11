@@ -48,7 +48,7 @@ Dumpsters.com publishes average price ranges for common projects ([Dumpsters.com
 | Home or garage cleanout | 10 or 15 yard | $307–$729 |
 | Roofing tear-off (shingles) | One or two 10 yard | $336–$435 per dumpster |
 | Bathroom or kitchen remodel | 20 yard | $424–$879 |
-| Yard waste, brush, small stumps | 10 or 15 yard | $387–$775 |
+| Yard waste, brush, small stumps | 10 or 15 yard | $387–$775. See [yard waste and tree debris removal](/yard-waste-and-tree-debris-removal-options/) |
 | Major multi-room renovation | 30 or 40 yard | $482–$1,302 |
 
 Thumbtack's project-type ranges run from **$349 to $554** for small home projects up to **$404 to $660** for commercial construction ([Thumbtack](https://www.thumbtack.com/p/dumpster-rental-prices)).

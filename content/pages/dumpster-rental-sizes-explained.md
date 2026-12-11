@@ -51,6 +51,8 @@ Remodeling a kitchen or bathroom? The [renovation debris guide](/renovation-debr
 
 Replacing a roof? The [roof replacement dumpster guide](/roof-replacement-dumpster-size-shingle-weight/) sizes the box by squares and layers, and notes that IKO says 30 and 40 yard boxes are not meant for asphalt shingles.
 
+Clearing leaves, brush, or tree debris? The [yard waste and tree debris guide](/yard-waste-and-tree-debris-removal-options/) compares city pickup, a junk removal crew, and a dumpster, and notes that published size advice for yard waste runs from a 10 yard to a 20 yard.
+
 ## The weight trap: why a half-full dumpster can be "full"
 
 Volume tells you what fits. Weight tells you what you will pay. Heavy debris hits the weight limit long before the box looks full. Here are weights from the U.S. EPA's volume-to-weight conversion table, so you can see the difference:

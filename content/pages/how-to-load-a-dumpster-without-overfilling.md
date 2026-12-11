@@ -66,7 +66,7 @@ Dumpsters.com gives this breakdown ([Dumpsters.com loading guide](https://www.du
 |---|---|
 | Heavy materials (concrete, brick, dirt) | On the bottom, spread out. Estimate the weight first. Many haulers want these in a separate box (see below). |
 | Construction debris (lumber, drywall, roofing) | In layers, broken into smaller pieces |
-| Yard waste | Branches stacked tightly; leaves and small material on top to fill gaps |
+| Yard waste | Branches stacked tightly; leaves and small material on top to fill gaps. See [yard waste and tree debris removal](/yard-waste-and-tree-debris-removal-options/) |
 | Household items (sofas, dressers, appliances that are allowed) | Heaviest pieces on the bottom; nest hollow items like chairs and bins |
 
 ## Keeping the weight even (and under the limit)
