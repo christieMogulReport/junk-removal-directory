@@ -166,6 +166,8 @@ Once family, buyers, and charities have taken what they will, what's left goes t
 
 **Watch for scams.** Grief and a deadline make people easy targets. The Iowa AG warns about pressure for immediate payment and requests to pay by gift card, wire, crypto, or payment app ([Iowa Attorney General](https://www.iowaattorneygeneral.gov/for-consumers/general-consumer-information/life-events/death-of-a-loved-one)). For haulers specifically, read [junk removal and dumpster rental scams: red flags](/junk-removal-and-dumpster-rental-scams-red-flags/). Get a written price, and keep every receipt. 1-800-GOT-JUNK notes cleanout costs are often reimbursable from the estate, so the executor will want records ([1-800-GOT-JUNK](https://www.1800gotjunk.com/us_en/blog/decluttering/estate-probate-cleanout)).
 
+**If the home was hoarded.** Expect more volume, more hazards (rodent droppings, mold, sharps), and more emotion. The [hoarding cleanout guide for families](/hoarding-cleanout-guide-for-families/) covers safety, published hoarding-cleanup prices, and mental health resources.
+
 ## Phase 9: Clean, close, and hand off
 
 - **Declutter first, then clean.** Angi lists house cleaning at **$25 to $200 per hour**, and a deep clean as an add-on of about **$70 to $370** ([Angi](https://www.angi.com/articles/estate-cleanout-services-cost.htm)).
@@ -236,6 +238,7 @@ If the house has to be emptied by a closing date or a lease end, tell the estate
 - [Junk removal and dumpster rental scams: red flags](/junk-removal-and-dumpster-rental-scams-red-flags/)
 - [Questions to ask before hiring a junk removal company](/questions-to-ask-before-hiring-a-junk-removal-company/)
 - [Move-out cleanout guide for landlords and tenants](/moving-out-cleanout-guide-for-landlords-and-tenants/)
+- [Hoarding cleanout guide for families](/hoarding-cleanout-guide-for-families/)
 
 ## Sources
 

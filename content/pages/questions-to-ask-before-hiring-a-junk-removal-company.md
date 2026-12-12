@@ -225,6 +225,7 @@ Text or email this to each company and compare the answers side by side:
 
 - [How much does junk removal cost?](/how-much-does-junk-removal-cost/)
 - [Junk removal and dumpster rental scams: red flags](/junk-removal-and-dumpster-rental-scams-red-flags/)
+- [Hoarding cleanout guide for families](/hoarding-cleanout-guide-for-families/) (extra questions for hoarding and biohazard jobs)
 - [What junk removal companies won't take](/what-junk-removal-companies-wont-take/)
 - [Junk removal vs. dumpster rental: which is cheaper?](/junk-removal-vs-dumpster-rental-which-is-cheaper/)
 - [Estate cleanout checklist](/estate-cleanout-checklist/)

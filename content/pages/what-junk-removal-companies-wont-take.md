@@ -22,6 +22,8 @@ These lists come from each company's own website. Local franchises can be strict
 
 The "from" prices are LoadUp's published starting prices for its own service. They are not industry averages, and your price depends on your area and how much you have. College HUNKS says its on-site estimate includes any extra disposal fees ([College HUNKS pricing](https://www.collegehunkshaulingjunk.com/pricing/junk-removal-pricing/)). Ask for that number before the crew loads anything.
 
+Cleaning out a hoarded home? Sharps, rodent droppings, mold, and animal or human waste need separate handling. See the [hoarding cleanout guide for families](/hoarding-cleanout-guide-for-families/) for CDC, EPA, and FDA guidance and who to call.
+
 ## What dumpster rental companies prohibit
 
 Dumpster lists are longer, because everything in the box goes to a landfill or transfer station that has its own rules.
