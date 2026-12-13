@@ -99,7 +99,7 @@ Before you sign:
 
 ## Phase 6: Donating
 
-Donating keeps usable things in use and shrinks what you pay to haul. Policies are set locally, so call first.
+Donating keeps usable things in use and shrinks what you pay to haul. Policies are set locally, so call first. (Downsizing a living parent's home for a move instead? See [downsizing and decluttering before a move](/downsizing-and-decluttering-before-a-move-sell-donate-haul/), including senior move managers and the 2026 IRS rules for donated goods.)
 
 | Charity | What it generally takes | Pickup | Source |
 |---|---|---|---|
@@ -239,6 +239,7 @@ If the house has to be emptied by a closing date or a lease end, tell the estate
 - [Questions to ask before hiring a junk removal company](/questions-to-ask-before-hiring-a-junk-removal-company/)
 - [Move-out cleanout guide for landlords and tenants](/moving-out-cleanout-guide-for-landlords-and-tenants/)
 - [Hoarding cleanout guide for families](/hoarding-cleanout-guide-for-families/)
+- [Downsizing and decluttering before a move: sell, donate, or haul](/downsizing-and-decluttering-before-a-move-sell-donate-haul/)
 
 ## Sources
 
