@@ -158,6 +158,8 @@ If the box has to go on the street instead, you may need a permit. See [Dumpster
 6. **Load evenly and stop at the fill limit you were given**, which may be well below the top edge.
 7. **Keep it clean**: no bags, wrappers, wood, or yard waste in the clean box.
 
+If the concrete or brick is part of a bigger DIY demolition, see [construction debris disposal for homeowners](/construction-debris-disposal-for-homeowners-diy-demolition/) for sorting piles, self-haul gate rates, and lead and asbestos checks before demo.
+
 ## Questions to ask before you book
 
 - Which sizes do you allow for **concrete, dirt, brick, asphalt, and rock**? How high can I fill each one?

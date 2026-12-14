@@ -184,6 +184,7 @@ Budget Dumpster says some junk removal companies accept shingles and many do not
 - [How to load a dumpster without overfilling](/how-to-load-a-dumpster-without-overfilling/)
 - [What can and can't go in a dumpster](/what-can-and-cant-go-in-a-dumpster/)
 - [Renovation debris guide: kitchen and bathroom remodel](/renovation-debris-guide-kitchen-bathroom-remodel-dumpster-size/)
+- [Construction debris disposal for homeowners: DIY demolition](/construction-debris-disposal-for-homeowners-diy-demolition/)
 - [Dumpster permit rules](/roll-off-dumpster-permit-rules/)
 - [Questions to ask before hiring a junk removal company](/questions-to-ask-before-hiring-a-junk-removal-company/)
 

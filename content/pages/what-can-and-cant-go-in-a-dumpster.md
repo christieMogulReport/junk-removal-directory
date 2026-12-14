@@ -177,6 +177,7 @@ A neighbor tossing a few tires or a paint can into your open box is still your p
 | Roofing | Shingles, underlayment, plywood | Weight. Some haulers want a dedicated shingle load. See [heavy debris](/heavy-debris-dumpsters-concrete-dirt-brick-roofing/) and the [roof replacement dumpster guide](/roof-replacement-dumpster-size-shingle-weight/) |
 | Yard or landscaping | Branches, shrubs, grass (where allowed) | Stumps (fee or size limit), dirt (heavy box), yard waste bans by area. See [yard waste and tree debris removal](/yard-waste-and-tree-debris-removal-options/) |
 | Concrete, patio, or driveway removal | Concrete, brick, asphalt in a heavy-debris box | Mixing with trash, which can turn a clean load into a mixed load. See [heavy debris](/heavy-debris-dumpsters-concrete-dirt-brick-roofing/) |
+| DIY demolition (walls, built-ins, small structures) | Wood, drywall, flooring, fixtures | Suspect asbestos, painted debris from pre-1978 homes, concrete or brick mixed into a regular box. See [construction debris disposal for homeowners](/construction-debris-disposal-for-homeowners-diy-demolition/) |
 | Hot tub removal | Wood, panels, shell pieces | Electrical parts and pumps. See [hot tub removal](/hot-tub-removal-cost-and-options/) |
 
 *Sources for "usually fine" and "watch for": [Budget Dumpster](https://www.budgetdumpster.com/resources/what-can-you-throw-dumpster.php), [Dumpsters.com](https://www.dumpsters.com/resources/prohibited-items), [ProGrade](https://www.progradeops.com/faqs) (shingle-load surcharge).*

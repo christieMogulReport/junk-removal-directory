@@ -29,7 +29,7 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 22. [DONE 2026-12-10] yard-waste-and-tree-debris-removal-options (city pickup vs haulers vs dumpster)
 23. [DONE 2026-12-11] hoarding-cleanout-guide-for-families (compassion, safety, professional cleanouts, mental health resources)
 24. [DONE 2026-12-12] downsizing-and-decluttering-before-a-move-sell-donate-haul
-25. construction-debris-disposal-for-homeowners-diy-demolition
+25. [DONE 2026-12-13] construction-debris-disposal-for-homeowners-diy-demolition
 26. shed-deck-fence-removal-disposal-guide
 
 ## Donation, recycling, and special items

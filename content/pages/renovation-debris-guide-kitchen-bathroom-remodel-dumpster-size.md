@@ -209,6 +209,7 @@ For a longer list, see [questions to ask before hiring a junk removal company](/
 - [What can and can't go in a dumpster](/what-can-and-cant-go-in-a-dumpster/)
 - [What junk removal companies won't take](/what-junk-removal-companies-wont-take/)
 - [Heavy debris dumpsters for concrete, dirt, brick, and roofing](/heavy-debris-dumpsters-concrete-dirt-brick-roofing/)
+- [Construction debris disposal for homeowners: DIY demolition](/construction-debris-disposal-for-homeowners-diy-demolition/)
 - [Appliance haul-away: refrigerators, washers, and dryers](/appliance-haul-away-refrigerators-washers-dryers/)
 - [Basement cleanout guide: water damage, flood debris, and hazmat notes](/basement-cleanout-guide-water-damage-and-hazmat-notes/)
 - [Garage cleanout checklist and what size dumpster you need](/garage-cleanout-checklist-and-what-size-dumpster/)
