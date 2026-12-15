@@ -224,6 +224,7 @@ See the full list in [questions to ask before hiring a junk removal company](/qu
 
 ## Related guides
 
+- [Shed, deck, and fence removal and disposal](/shed-deck-fence-removal-disposal-guide/)
 - [Heavy debris dumpsters for concrete, dirt, brick, and roofing](/heavy-debris-dumpsters-concrete-dirt-brick-roofing/)
 - [Renovation debris guide: kitchen and bathroom remodel](/renovation-debris-guide-kitchen-bathroom-remodel-dumpster-size/)
 - [Roof replacement dumpster size and shingle weight](/roof-replacement-dumpster-size-shingle-weight/)

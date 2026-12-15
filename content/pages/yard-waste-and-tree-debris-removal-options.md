@@ -218,6 +218,7 @@ Budget Dumpster compares volume this way: filling a 40 yard bin is equal to abou
 
 ## Related guides
 
+- [Shed, deck, and fence removal and disposal](/shed-deck-fence-removal-disposal-guide/)
 - [What can and can't go in a dumpster](/what-can-and-cant-go-in-a-dumpster/)
 - [How much does a dumpster rental cost?](/how-much-does-a-dumpster-rental-cost/)
 - [Dumpster rental sizes explained](/dumpster-rental-sizes-explained/)

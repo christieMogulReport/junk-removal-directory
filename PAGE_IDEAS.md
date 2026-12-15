@@ -30,7 +30,7 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 23. [DONE 2026-12-11] hoarding-cleanout-guide-for-families (compassion, safety, professional cleanouts, mental health resources)
 24. [DONE 2026-12-12] downsizing-and-decluttering-before-a-move-sell-donate-haul
 25. [DONE 2026-12-13] construction-debris-disposal-for-homeowners-diy-demolition
-26. shed-deck-fence-removal-disposal-guide
+26. [DONE 2026-12-14] shed-deck-fence-removal-disposal-guide
 
 ## Donation, recycling, and special items
 27. donate-or-junk-it-where-furniture-and-household-goods-can-go (Habitat ReStore, Goodwill, Salvation Army policies)
