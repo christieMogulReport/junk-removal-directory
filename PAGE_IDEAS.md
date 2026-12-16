@@ -33,7 +33,7 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 26. [DONE 2026-12-14] shed-deck-fence-removal-disposal-guide
 
 ## Donation, recycling, and special items
-27. donate-or-junk-it-where-furniture-and-household-goods-can-go (Habitat ReStore, Goodwill, Salvation Army policies)
+27. [DONE 2026-12-15] donate-or-junk-it-where-furniture-and-household-goods-can-go
 28. electronics-e-waste-disposal-tvs-computers-batteries (EPA, retailer programs)
 29. old-paint-propane-and-chemical-disposal-household-hazardous-waste (EPA, Earth911)
 30. piano-pool-table-and-heavy-furniture-removal
