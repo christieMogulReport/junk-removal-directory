@@ -34,7 +34,7 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 
 ## Donation, recycling, and special items
 27. [DONE 2026-12-15] donate-or-junk-it-where-furniture-and-household-goods-can-go
-28. electronics-e-waste-disposal-tvs-computers-batteries (EPA, retailer programs)
+28. [DONE 2026-12-16] electronics-e-waste-disposal-tvs-computers-batteries
 29. old-paint-propane-and-chemical-disposal-household-hazardous-waste (EPA, Earth911)
 30. piano-pool-table-and-heavy-furniture-removal
 31. old-tires-and-car-parts-disposal
