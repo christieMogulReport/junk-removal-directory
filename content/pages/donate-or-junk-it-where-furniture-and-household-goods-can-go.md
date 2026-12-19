@@ -76,7 +76,7 @@ These are the items most likely to end up with a junk hauler or at the dump:
 - **Recalled products of any kind.** Check [cpsc.gov](https://www.cpsc.gov/Recalls) before donating.
 - **Old TVs.** Habitat and The Salvation Army both use a 5-year cutoff. Goodwill lists refuse tube TVs.
 - **Stained, torn, or pet-damaged upholstery.** Habitat says so outright, and Goodwill Sacramento refuses soiled items.
-- **Pianos and pool tables.** Goodwill Sacramento refuses both.
+- **Pianos and pool tables.** Goodwill Sacramento refuses both. See [piano, pool table, and heavy furniture removal](/piano-pool-table-and-heavy-furniture-removal/).
 - **Older, broken, built-in, or gas appliances.** See [appliance haul-away options](/appliance-haul-away-refrigerators-washers-dryers/).
 - **Paint, chemicals, gas cans, and propane.** These are hazardous waste, not donations. Many junk haulers won't take them either. See [what junk removal companies won't take](/what-junk-removal-companies-wont-take/).
 
