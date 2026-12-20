@@ -37,7 +37,7 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 28. [DONE 2026-12-16] electronics-e-waste-disposal-tvs-computers-batteries
 29. [DONE 2026-12-17] old-paint-propane-and-chemical-disposal-household-hazardous-waste (EPA, Earth911)
 30. [DONE 2026-12-18] piano-pool-table-and-heavy-furniture-removal
-31. old-tires-and-car-parts-disposal
+31. [DONE 2026-12-19] old-tires-and-car-parts-disposal
 32. carpet-and-flooring-removal-and-disposal
 
 ## Money pages (only with real, sourced programs; draft outreach for Christie's approval, never send)
