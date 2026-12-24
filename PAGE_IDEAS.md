@@ -45,4 +45,3 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 34. [DONE 2026-12-22] junk-removal-franchises-compared-1-800-got-junk-college-hunks-and-others (public info only)
 
 ## Later: city pages (only with real, verified local providers, hours, and prices)
-35. junk-removal-and-dumpster-rental-in-tulsa-ok (pilot city, matches the shred site; verify every listing)
