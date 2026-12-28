@@ -45,3 +45,6 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 34. [DONE 2026-12-22] junk-removal-franchises-compared-1-800-got-junk-college-hunks-and-others (public info only)
 
 ## Later: city pages (only with real, verified local providers, hours, and prices)
+
+## Seasonal
+39. [DONE 2026-12-27] christmas-tree-disposal-and-holiday-cleanup: post-holiday guide (city tree pickup, drop-off and mulching, junk haulers, boxes, lights, wrapping paper) — fresh idea, not from queue
