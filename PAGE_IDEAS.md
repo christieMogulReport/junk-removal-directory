@@ -39,6 +39,7 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 30. [DONE 2026-12-18] piano-pool-table-and-heavy-furniture-removal
 31. [DONE 2026-12-19] old-tires-and-car-parts-disposal
 32. [DONE 2026-12-20] carpet-and-flooring-removal-and-disposal
+40. [DONE 2026-12-28] how-to-get-rid-of-a-couch-or-sofa: couch disposal options (donation, selling or giveaway, city bulk pickup, junk haulers, retailer haul-away, DIY drop-off, sleeper sofas, bed bugs) — fresh idea, not from queue
 
 ## Money pages (only with real, sourced programs; draft outreach for Christie's approval, never send)
 33. [DONE 2026-12-21] best-dumpster-rental-marketplaces-compared (only after reviewing real programs)
