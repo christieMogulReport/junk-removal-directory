@@ -127,6 +127,7 @@ If the item is going to disposal, a junk removal crew or upfront heavy-item haul
 ## Related guides
 
 - [How Much Does Junk Removal Cost?](/how-much-does-junk-removal-cost/)
+- [How to Get Rid of a Treadmill or Exercise Equipment](/how-to-get-rid-of-a-treadmill-or-exercise-equipment/)
 - [Donate or Junk It? Where Old Furniture and Household Goods Can Go](/donate-or-junk-it-where-furniture-and-household-goods-can-go/)
 - [What Junk Removal Companies Won't Take](/what-junk-removal-companies-wont-take/)
 - [Junk Removal vs. Dumpster Rental: Which Is Cheaper?](/junk-removal-vs-dumpster-rental-which-is-cheaper/)

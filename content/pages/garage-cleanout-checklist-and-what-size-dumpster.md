@@ -170,6 +170,7 @@ For a longer list, see [Questions to ask before hiring a junk removal company](/
 ## Related guides
 
 - [Dumpster rental sizes explained](/dumpster-rental-sizes-explained/)
+- [How to get rid of a treadmill or exercise equipment](/how-to-get-rid-of-a-treadmill-or-exercise-equipment/)
 - [How much does a dumpster rental cost?](/how-much-does-a-dumpster-rental-cost/)
 - [How much does junk removal cost?](/how-much-does-junk-removal-cost/)
 - [Junk removal vs. dumpster rental: which is cheaper?](/junk-removal-vs-dumpster-rental-which-is-cheaper/)
