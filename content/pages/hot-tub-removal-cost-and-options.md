@@ -189,6 +189,7 @@ For a tub built into a deck, LoadUp says it "may need some structural work first
 
 ## Related guides
 
+- [Above-ground pool removal cost and disposal](/above-ground-pool-removal-cost-and-disposal/)
 - [How much does junk removal cost?](/how-much-does-junk-removal-cost/)
 - [How much does a dumpster rental cost?](/how-much-does-a-dumpster-rental-cost/)
 - [Dumpster rental sizes explained](/dumpster-rental-sizes-explained/)

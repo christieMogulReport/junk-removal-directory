@@ -205,6 +205,7 @@ It depends on your city. Angi says larger or utility-connected sheds commonly ne
 
 ## Related guides
 
+- [Above-ground pool removal cost and disposal](/above-ground-pool-removal-cost-and-disposal/)
 - [Construction debris disposal for homeowners](/construction-debris-disposal-for-homeowners-diy-demolition/)
 - [Heavy debris dumpsters for concrete, dirt, brick, and roofing](/heavy-debris-dumpsters-concrete-dirt-brick-roofing/)
 - [Yard waste and tree debris removal](/yard-waste-and-tree-debris-removal-options/)
