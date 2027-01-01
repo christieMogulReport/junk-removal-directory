@@ -140,6 +140,7 @@ The drive still holds your data. CISA and Colorado describe removing the drive a
 
 ## Related guides
 
+- [Office cleanout and office furniture removal](/office-cleanout-and-office-furniture-removal/)
 - [What junk removal companies won't take](/what-junk-removal-companies-wont-take/)
 - [How much does junk removal cost?](/how-much-does-junk-removal-cost/)
 - [Donate or junk it? Where furniture and household goods can go](/donate-or-junk-it-where-furniture-and-household-goods-can-go/)

@@ -32,6 +32,7 @@ Rules: city-agnostic guides first. Every number needs a named public source link
 25. [DONE 2026-12-13] construction-debris-disposal-for-homeowners-diy-demolition
 26. [DONE 2026-12-14] shed-deck-fence-removal-disposal-guide
 42. [DONE 2026-12-30] above-ground-pool-removal-cost-and-disposal: above-ground pool removal (costs, selling or giving away, draining rules, DIY teardown, liner, frame, and pump disposal, dumpsters, city bulk pickup, pool chemicals) — fresh idea, not from queue
+43. [DONE 2026-12-31] office-cleanout-and-office-furniture-removal: office cleanout and office furniture removal (costs, desks, cubicles, filing cabinets, chairs, resale and donation, e-waste, confidential papers, dumpsters) — fresh idea, not from queue
 
 ## Donation, recycling, and special items
 27. [DONE 2026-12-15] donate-or-junk-it-where-furniture-and-household-goods-can-go
