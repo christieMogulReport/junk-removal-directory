@@ -112,7 +112,7 @@ A crew carries the appliance out, including from basements and upper floors, and
 
 Angi puts the national average at about **$100** per appliance, with most people paying **$60 to $180**. City averages run from **$80** in Austin to **$150** in New York. Angi also notes that fridges, ACs, and microwaves may carry environmental disposal fees, and that tipping crews **$10 to $20** each is optional. For a published per-item price, LoadUp lists refrigerator removal **from $115** in-home, **$110** curbside, and **$125** same-day, with additional appliances **from +$15** each. Final price depends on ZIP code and conditions. LoadUp won't take a fridge that is still connected to a water line or hasn't been unplugged ([LoadUp](https://goloadup.com/refrigerator-removal/)).
 
-For full-truck and other item prices, see [How much does junk removal cost?](/how-much-does-junk-removal-cost/).
+For full-truck and other item prices, see [How much does junk removal cost?](/how-much-does-junk-removal-cost/). Getting rid of an old hot water tank? See [Water heater removal and disposal](/water-heater-removal-and-disposal/) for installer haul-away, draining, and safe disconnect steps.
 
 ## 7. Dumpsters: usually not for fridges
 
